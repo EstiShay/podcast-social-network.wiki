@@ -1,6 +1,5 @@
 Welcome to the podcast-social-network wiki!
 
-<img src="wireframes/sitemap.JPG" width="300px" height="400px" />
-<img src="wireframes/newsfeed.JPG" width="300px" height="400px" />
-<img src="wireframes/podcast_detail.JPG" width="300px" height="400px" />
-
+[[https://github.com/EstiShay/podcast-social-network/blob/master/wireframes/sitemap.JPG|alt=sitemap]]
+[[https://github.com/EstiShay/podcast-social-network/blob/master/wireframes/newsfeed.JPG|alt=newsfeed]]
+[[https://github.com/EstiShay/podcast-social-network/blob/master/wireframes/podcast_detail.JPG|alt=podcast-detail]]
